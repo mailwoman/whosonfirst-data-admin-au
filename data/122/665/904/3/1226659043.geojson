@@ -27,6 +27,12 @@
     "lbl:bbox":"149.79667,-32.55333,149.83667,-32.51333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8368206762329: \"fb7aa812-8533-4839-9ed6-a08370eea4f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2145473
+        "gn:id":2145473,
+        "ovtr:id":"fb7aa812-8533-4839-9ed6-a08370eea4f1"
     },
     "wof:country":"AU",
     "wof:geomhash":"9c58585ffbd4aa3cd1f8ecfe9a06d9d7",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226659043,
-    "wof:lastmodified":1566603625,
+    "wof:lastmodified":1796066469,
     "wof:name":"Upper Botoblar",
     "wof:parent_id":404224109,
     "wof:placetype":"locality",

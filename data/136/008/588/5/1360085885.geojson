@@ -27,6 +27,12 @@
     "lbl:bbox":"145.93,-17.45333,145.97,-17.41333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8791819497559: \"0a0b0b36-a481-4b30-8cfc-42962dce3262\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2144331
+        "gn:id":2144331,
+        "ovtr:id":"0a0b0b36-a481-4b30-8cfc-42962dce3262"
     },
     "wof:country":"AU",
     "wof:geomhash":"6f3d9a3e005950f054a3953339b61c84",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360085885,
-    "wof:lastmodified":1566601082,
+    "wof:lastmodified":1796066469,
     "wof:name":"Waughs Pocket",
     "wof:parent_id":404542155,
     "wof:placetype":"locality",

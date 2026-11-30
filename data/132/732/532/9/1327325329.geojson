@@ -27,6 +27,12 @@
     "lbl:bbox":"142.83,-37.50333,142.87,-37.46333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8201171237276: \"37b94543-5cee-489e-9402-a47f1f199d4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2151039
+        "gn:id":2151039,
+        "ovtr:id":"37b94543-5cee-489e-9402-a47f1f199d4f"
     },
     "wof:country":"AU",
     "wof:geomhash":"e669fade5403c5fea90e7866c410abe1",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1327325329,
-    "wof:lastmodified":1566599960,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ross Bridge",
     "wof:parent_id":404540427,
     "wof:placetype":"locality",

@@ -15,6 +15,13 @@
     "lbl:longitude":151.286621,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2208305: \"Dee Why\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2208305"
+        }
+    ],
     "mps:latitude":-33.752429,
     "mps:longitude":151.286621,
     "mz:hierarchy_label":1,
@@ -107,7 +114,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2169208,
+        "gn:id":2208305,
         "qs_pg:id":572996,
         "wd:id":"Q5249966",
         "wk:page":"Dee Why"
@@ -133,7 +140,7 @@
         }
     ],
     "wof:id":101930081,
-    "wof:lastmodified":1795925388,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dee Why",
     "wof:parent_id":404222999,
     "wof:placetype":"locality",

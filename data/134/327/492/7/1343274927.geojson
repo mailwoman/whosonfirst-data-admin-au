@@ -27,6 +27,12 @@
     "lbl:bbox":"152.62047,-30.4662,152.66047,-30.4262",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8681821720368: \"3da977b8-f166-4120-8d50-1af7cc5c7c58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8628228
+        "gn:id":8628228,
+        "ovtr:id":"3da977b8-f166-4120-8d50-1af7cc5c7c58"
     },
     "wof:country":"AU",
     "wof:geomhash":"357b31a74746763f95192a128ddd8eee",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343274927,
-    "wof:lastmodified":1566600450,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darwood",
     "wof:parent_id":404222975,
     "wof:placetype":"locality",

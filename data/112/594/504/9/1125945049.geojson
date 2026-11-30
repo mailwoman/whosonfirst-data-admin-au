@@ -16,6 +16,12 @@
     "lbl:longitude":150.430298,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8628566734144: \"dee2f9ea-8938-4c29-9264-a319acfc86f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":28584294,
+        "ovtr:id":"dee2f9ea-8938-4c29-9264-a319acfc86f4",
         "qs_pg:id":987392
     },
     "wof:country":"AU",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1125945049,
-    "wof:lastmodified":1566603243,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bugong",
     "wof:parent_id":404221741,
     "wof:placetype":"locality",

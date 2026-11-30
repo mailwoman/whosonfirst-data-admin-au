@@ -27,6 +27,12 @@
     "lbl:bbox":"150.69667,-34.90333,150.73667,-34.86333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8732169172671: \"296b08d7-369f-423d-ae3e-5f24edba790e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2159455
+        "gn:id":2159455,
+        "ovtr:id":"296b08d7-369f-423d-ae3e-5f24edba790e"
     },
     "wof:country":"AU",
     "wof:geomhash":"ea5c4088db87581ff9c5de01ca4858d8",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326638665,
-    "wof:lastmodified":1566599978,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lower Numba",
     "wof:parent_id":404225749,
     "wof:placetype":"locality",

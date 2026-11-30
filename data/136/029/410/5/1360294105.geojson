@@ -27,6 +27,12 @@
     "lbl:bbox":"153.39667,-28.65333,153.43667,-28.61333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8930426512468: \"73999e19-7c9a-4bfc-8709-6c0affaf29f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2157506
+        "gn:id":2157506,
+        "ovtr:id":"73999e19-7c9a-4bfc-8709-6c0affaf29f9"
     },
     "wof:country":"AU",
     "wof:geomhash":"a6c4f854124897165c7252c0c6408a80",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1360294105,
-    "wof:lastmodified":1566601090,
+    "wof:lastmodified":1796066469,
     "wof:name":"Minynon",
     "wof:parent_id":404223665,
     "wof:placetype":"locality",

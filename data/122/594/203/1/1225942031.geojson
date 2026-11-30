@@ -27,6 +27,12 @@
     "lbl:bbox":"116.46333,-31.65333,116.50333,-31.61333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8485187239620: \"ad24e6a4-8c36-453f-97d7-d6f0104d159b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2069744
+        "gn:id":2069744,
+        "ovtr:id":"ad24e6a4-8c36-453f-97d7-d6f0104d159b"
     },
     "wof:country":"AU",
     "wof:geomhash":"707d9586b24a8dc19bef0e22fdcce044",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1225942031,
-    "wof:lastmodified":1566603580,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hoddy Well",
     "wof:parent_id":404547843,
     "wof:placetype":"locality",

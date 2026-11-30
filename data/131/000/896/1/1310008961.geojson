@@ -27,6 +27,12 @@
     "lbl:bbox":"148.44418,-34.45627,148.48418,-34.41627",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8108451819263: \"54e4d5b0-b0d1-47f9-8e90-261dff7a3104\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8614241
+        "gn:id":8614241,
+        "ovtr:id":"54e4d5b0-b0d1-47f9-8e90-261dff7a3104"
     },
     "wof:country":"AU",
     "wof:geomhash":"2ffbc6545d634ede1cfbf2acf43ed855",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310008961,
-    "wof:lastmodified":1795925388,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bawang",
     "wof:parent_id":404227327,
     "wof:placetype":"locality",

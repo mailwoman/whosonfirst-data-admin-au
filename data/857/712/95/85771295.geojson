@@ -15,6 +15,12 @@
     "lbl:latitude":-34.938504,
     "lbl:longitude":138.660068,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=101935721 name=Adelaide: \"Burnside is a suburb of Adelaide and Hazelwood Park is a neighbouring suburb, not its parent; a separate Burnside locality record 101935831 sits 0.6 km away.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":-34.938258,
     "mps:longitude":138.657905,
     "mz:hierarchy_label":0,
@@ -123,14 +129,14 @@
     ],
     "src:lbl_centroid":"yerbashapes",
     "wof:belongsto":[
-        102191583,
-        1376953367,
-        404545477,
         85632793,
-        101936121,
+        85681519,
+        101935721,
+        102048711,
+        102191583,
         136253039,
-        102048505,
-        85681519
+        404544867,
+        1376953367
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -147,10 +153,10 @@
         {
             "continent_id":102191583,
             "country_id":85632793,
-            "county_id":102048505,
+            "county_id":102048711,
             "empire_id":136253039,
-            "localadmin_id":404545477,
-            "locality_id":101936121,
+            "localadmin_id":404544867,
+            "locality_id":101935721,
             "macrocounty_id":1376953367,
             "neighbourhood_id":85771295,
             "region_id":85681519
@@ -160,9 +166,9 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1636494492,
+    "wof:lastmodified":1796066469,
     "wof:name":"Burnside",
-    "wof:parent_id":101936121,
+    "wof:parent_id":101935721,
     "wof:placetype":"neighbourhood",
     "wof:repo":"whosonfirst-data-admin-au",
     "wof:superseded_by":[],

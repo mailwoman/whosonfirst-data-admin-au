@@ -27,6 +27,12 @@
     "lbl:bbox":"139.14667,-34.27,139.18667,-34.23",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8830044725076: \"ab42d41d-9b38-4cac-8a18-b1d59de2a48f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2064889
+        "gn:id":2064889,
+        "ovtr:id":"ab42d41d-9b38-4cac-8a18-b1d59de2a48f"
     },
     "wof:country":"AU",
     "wof:geomhash":"da8ad9609fd72706f1ca7fa2f0e64688",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310410607,
-    "wof:lastmodified":1566601025,
+    "wof:lastmodified":1796066469,
     "wof:name":"Neale Flat",
     "wof:parent_id":404545271,
     "wof:placetype":"locality",

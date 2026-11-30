@@ -27,6 +27,12 @@
     "lbl:bbox":"135.41725,-12.27252,135.45725,-12.23252",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8616799614465: \"a979cb81-f598-4aa5-a758-4b571d0e8830\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8605845
+        "gn:id":8605845,
+        "ovtr:id":"a979cb81-f598-4aa5-a758-4b571d0e8830"
     },
     "wof:country":"AU",
     "wof:geomhash":"b108c5be275541949d808622984baf4c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293100455,
-    "wof:lastmodified":1566600823,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mapurru",
     "wof:parent_id":404549699,
     "wof:placetype":"locality",

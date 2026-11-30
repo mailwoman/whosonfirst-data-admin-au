@@ -27,6 +27,12 @@
     "lbl:bbox":"145.51333,-36.88667,145.55333,-36.84667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8857141759933: \"ce3b0148-2536-4b7c-93b3-f2a8dc6bcaf2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2170031
+        "gn:id":2170031,
+        "ovtr:id":"ce3b0148-2536-4b7c-93b3-f2a8dc6bcaf2"
     },
     "wof:country":"AU",
     "wof:geomhash":"f3e5721707f9e01550094e2dbf2b686e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209027721,
-    "wof:lastmodified":1566600947,
+    "wof:lastmodified":1796066469,
     "wof:name":"Creighton Creek",
     "wof:parent_id":404540103,
     "wof:placetype":"locality",

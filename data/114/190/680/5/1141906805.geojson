@@ -15,6 +15,13 @@
     "lbl:longitude":151.300005,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 8310663: \"Central Coast\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/8310663"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -174,7 +181,9 @@
         102048513
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":8310663
+    },
     "wof:country":"AU",
     "wof:created":1499130641,
     "wof:geomhash":"b3a1a661c2f43e23e29f2b645c00fe70",
@@ -190,7 +199,7 @@
         }
     ],
     "wof:id":1141906805,
-    "wof:lastmodified":1636494708,
+    "wof:lastmodified":1796066469,
     "wof:name":"Central Coast",
     "wof:parent_id":404226129,
     "wof:placetype":"locality",

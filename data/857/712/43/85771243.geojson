@@ -16,6 +16,12 @@
     "lbl:latitude":-35.411616,
     "lbl:longitude":149.066971,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=1377004279 name=Canberra: \"Tuggeranong is a district of Canberra and Greenway is one of the suburbs inside it, so the hierarchy is inverted.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":-35.40842,
     "mps:longitude":149.062373,
     "mz:hierarchy_label":0,
@@ -88,12 +94,12 @@
     "src:lbl_centroid":"yerbashapes",
     "wd:wordcount":1828,
     "wof:belongsto":[
-        102191583,
-        404550015,
         85632793,
-        101938795,
+        85681493,
+        102191583,
         136253039,
-        85681493
+        404549959,
+        1377004279
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -114,8 +120,8 @@
             "continent_id":102191583,
             "country_id":85632793,
             "empire_id":136253039,
-            "localadmin_id":404550015,
-            "locality_id":101938795,
+            "localadmin_id":404549959,
+            "locality_id":1377004279,
             "neighbourhood_id":85771243,
             "region_id":85681493
         }
@@ -124,9 +130,9 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1690852040,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tuggeranong",
-    "wof:parent_id":101938795,
+    "wof:parent_id":1377004279,
     "wof:placetype":"neighbourhood",
     "wof:repo":"whosonfirst-data-admin-au",
     "wof:superseded_by":[],

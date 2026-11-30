@@ -27,6 +27,12 @@
     "lbl:bbox":"149.74667,-30.38667,149.78667,-30.34667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8160956187587: \"3ec6a866-f1c2-4f8d-86eb-693eef1023a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2146666
+        "gn:id":2146666,
+        "ovtr:id":"3ec6a866-f1c2-4f8d-86eb-693eef1023a1"
     },
     "wof:country":"AU",
     "wof:geomhash":"a0301984793ec241ea020db960bbbb4e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260191773,
-    "wof:lastmodified":1566601011,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tibbereenah",
     "wof:parent_id":404225221,
     "wof:placetype":"locality",

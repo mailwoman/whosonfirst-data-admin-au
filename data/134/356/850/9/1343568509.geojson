@@ -27,6 +27,12 @@
     "lbl:bbox":"134.80323,-12.30821,134.84323,-12.26821",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8953709589082: \"946fb2a1-30c1-4144-bf28-e9fa16a36a05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8605907
+        "gn:id":8605907,
+        "ovtr:id":"946fb2a1-30c1-4144-bf28-e9fa16a36a05"
     },
     "wof:country":"AU",
     "wof:geomhash":"828d99d2cf7d3f89b1d58d15404ecfb5",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343568509,
-    "wof:lastmodified":1566600432,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gaiawdjapin",
     "wof:parent_id":404549699,
     "wof:placetype":"locality",

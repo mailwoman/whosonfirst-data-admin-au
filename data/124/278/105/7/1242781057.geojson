@@ -27,6 +27,12 @@
     "lbl:bbox":"149.43595,-33.14443,149.47595,-33.10443",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8788566250701: \"b838be7d-55f0-4ffc-b53c-8b65902bc173\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8614427
+        "gn:id":8614427,
+        "ovtr:id":"b838be7d-55f0-4ffc-b53c-8b65902bc173"
     },
     "wof:country":"AU",
     "wof:geomhash":"abefb23119df1b8e16986ae09b42be04",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1242781057,
-    "wof:lastmodified":1566603518,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bruibun",
     "wof:parent_id":404223917,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"135.67154,-14.18577,135.71154,-14.14577",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8467118650884: \"715a003b-442c-434b-85c4-d1088ff21241\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8605687
+        "gn:id":8605687,
+        "ovtr:id":"715a003b-442c-434b-85c4-d1088ff21241"
     },
     "wof:country":"AU",
     "wof:geomhash":"4203c0ae31fd66d11f1f46cceaa61a80",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193148653,
-    "wof:lastmodified":1566600980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wumajbarr",
     "wof:parent_id":404549823,
     "wof:placetype":"locality",

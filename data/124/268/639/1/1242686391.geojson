@@ -27,6 +27,12 @@
     "lbl:bbox":"152.86144,-28.41225,152.90144,-28.37225",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8245210639053: \"7bdc70dd-3798-4575-b46c-f0d5138b3e01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8628346
+        "gn:id":8628346,
+        "ovtr:id":"7bdc70dd-3798-4575-b46c-f0d5138b3e01"
     },
     "wof:country":"AU",
     "wof:geomhash":"3ca2dad108e517a7dc41e041f197a190",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1242686391,
-    "wof:lastmodified":1566603495,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lindsay View",
     "wof:parent_id":404225489,
     "wof:placetype":"locality",

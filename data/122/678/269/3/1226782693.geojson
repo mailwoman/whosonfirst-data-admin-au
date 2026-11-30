@@ -27,6 +27,12 @@
     "lbl:bbox":"151.49667,-25.63667,151.53667,-25.59667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8640094758010: \"11a0e763-104c-4e78-84ad-99123c691564\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2156676
+        "gn:id":2156676,
+        "ovtr:id":"11a0e763-104c-4e78-84ad-99123c691564"
     },
     "wof:country":"AU",
     "wof:geomhash":"ca1d51a8f712b37a255f2f0ee311b015",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226782693,
-    "wof:lastmodified":1566603614,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mount Debatable",
     "wof:parent_id":404541285,
     "wof:placetype":"locality",

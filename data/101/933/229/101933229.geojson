@@ -16,6 +16,12 @@
     "lbl:longitude":144.978682,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":6.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row landmarks.db landmark_name (name_key='naarm', qid='Q3141'), joined on concordances (101933229, wd:id, Q3141): \"naarm\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":-37.825071,
     "mps:longitude":144.978682,
     "mz:hierarchy_label":1,
@@ -537,6 +543,9 @@
     "name:ukr_x_preferred":[
         "\u041c\u0435\u043b\u044c\u0431\u0443\u0440\u043d"
     ],
+    "name:und_x_variant":[
+        "Naarm"
+    ],
     "name:urd_x_preferred":[
         "\u0645\u0644\u0628\u0648\u0631\u0646"
     ],
@@ -762,7 +771,7 @@
     "wof:lang_x_spoken":[
         "eng"
     ],
-    "wof:lastmodified":1706239312,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Melbourne",
     "wof:parent_id":404539427,

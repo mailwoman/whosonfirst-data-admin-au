@@ -27,6 +27,12 @@
     "lbl:bbox":"152.81333,-28.65333,152.85333,-28.61333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8736348456732: \"ee234162-1921-481c-945d-1b9a602b50b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2165680
+        "gn:id":2165680,
+        "ovtr:id":"ee234162-1921-481c-945d-1b9a602b50b2"
     },
     "wof:country":"AU",
     "wof:geomhash":"2b1c558349ff341b1b8ec6d71a421f9d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327234793,
-    "wof:lastmodified":1566599948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghinnighi",
     "wof:parent_id":404223061,
     "wof:placetype":"locality",

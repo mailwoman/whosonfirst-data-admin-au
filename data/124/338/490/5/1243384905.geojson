@@ -27,6 +27,12 @@
     "lbl:bbox":"147.09309,-37.80663,147.13309,-37.76663",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8518026777663: \"bded2597-106a-4d94-bae7-61f74a3c3ae8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8578687
+        "gn:id":8578687,
+        "ovtr:id":"bded2597-106a-4d94-bae7-61f74a3c3ae8"
     },
     "wof:country":"AU",
     "wof:geomhash":"95ce005d234b6f9e1197b8f623978041",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243384905,
-    "wof:lastmodified":1566603474,
+    "wof:lastmodified":1796066469,
     "wof:name":"Colloden",
     "wof:parent_id":404537883,
     "wof:placetype":"locality",

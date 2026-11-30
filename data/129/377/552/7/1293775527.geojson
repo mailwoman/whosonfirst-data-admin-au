@@ -27,6 +27,12 @@
     "lbl:bbox":"146.08,-37.43667,146.12,-37.39667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8852323274363: \"1e932e2f-c863-4853-9053-acc47f8c0317\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2167294
+        "gn:id":2167294,
+        "ovtr:id":"1e932e2f-c863-4853-9053-acc47f8c0317"
     },
     "wof:country":"AU",
     "wof:geomhash":"083dbae2a1d8f998ed72290c00e57f3c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293775527,
-    "wof:lastmodified":1566600774,
+    "wof:lastmodified":1796066469,
     "wof:name":"Enochs Point",
     "wof:parent_id":404538981,
     "wof:placetype":"locality",

@@ -16,6 +16,12 @@
     "lbl:latitude":-27.420328,
     "lbl:longitude":153.062135,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=1377004407 name=Brisbane: \"Clayfield is a suburb of Brisbane and Hendra is the neighbouring suburb, not its parent; a Clayfield locality record 101934173 with the same gn:id 6943581 and wd:id Q5130088 sits 0.1 km away under Brisbane.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":-27.420328,
     "mps:longitude":153.062135,
     "mz:hierarchy_label":0,
@@ -70,14 +76,14 @@
     ],
     "src:lbl_centroid":"mapshaper",
     "wof:belongsto":[
-        102191583,
-        1376953397,
-        404543751,
         85632793,
-        101934527,
-        136253039,
+        85681463,
         102049495,
-        85681463
+        102191583,
+        136253039,
+        404541435,
+        1376953397,
+        1377004407
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -99,17 +105,17 @@
             "country_id":85632793,
             "county_id":102049495,
             "empire_id":136253039,
-            "localadmin_id":404543751,
-            "locality_id":101934527,
+            "localadmin_id":404541435,
+            "locality_id":1377004407,
             "macrocounty_id":1376953397,
             "neighbourhood_id":85774101,
             "region_id":85681463
         }
     ],
     "wof:id":85774101,
-    "wof:lastmodified":1690852043,
+    "wof:lastmodified":1796066469,
     "wof:name":"Clayfield",
-    "wof:parent_id":101934527,
+    "wof:parent_id":1377004407,
     "wof:placetype":"neighbourhood",
     "wof:repo":"whosonfirst-data-admin-au",
     "wof:superseded_by":[],
